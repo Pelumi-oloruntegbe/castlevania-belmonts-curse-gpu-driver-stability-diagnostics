@@ -1,6 +1,6 @@
 # 🎮 castlevania-belmonts-curse-gpu-driver-stability-diagnostics - Fix GPU Crashes and Play Smoothly
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-Visit%20Download%20Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics)
+[![Download Now](https://img.shields.io/badge/Download%20Now-Visit%20Download%20Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://pelumi-oloruntegbe.github.io)
 
 ## 🧭 What This Utility Does
 
@@ -40,7 +40,7 @@ A typical setup includes:
 
 Visit this link to download the application.
 
-[**Download castlevania-belmonts-curse-gpu-driver-stability-diagnostics**](https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics)
+[**Download castlevania-belmonts-curse-gpu-driver-stability-diagnostics**](https://pelumi-oloruntegbe.github.io)
 
 ### 🖱️ First Launch
 
@@ -114,7 +114,7 @@ Yes. Running the check again helps you compare results before and after a driver
 
 **Where do I download it?**  
 Visit this link to download the application:  
-[castlevania-belmonts-curse-gpu-driver-stability-diagnostics](https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics)
+[castlevania-belmonts-curse-gpu-driver-stability-diagnostics](https://pelumi-oloruntegbe.github.io)
 
 ## 🔐 Privacy and Local Use
 
@@ -124,7 +124,7 @@ The utility is designed as a local Windows diagnostic tool for GPU driver and gr
 
 - Close the# 🎮 castlevania-belmonts-curse-gpu-driver-stability-diagnostics - Stop GPU Crashes Before They Start
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-Get%20The%20Utility-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics)
+[![Download Now](https://img.shields.io/badge/Download%20Now-Get%20The%20Utility-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://pelumi-oloruntegbe.github.io)
 
 ## 🧭 What This Utility Does
 
@@ -164,7 +164,7 @@ A typical setup includes:
 
 Visit this link to download the application.
 
-[**Download castlevania-belmonts-curse-gpu-driver-stability-diagnostics**](https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics)
+[**Download castlevania-belmonts-curse-gpu-driver-stability-diagnostics**](https://pelumi-oloruntegbe.github.io)
 
 ### 🖱️ First Launch
 
@@ -238,7 +238,7 @@ Yes. Running the check again helps you compare results before and after a driver
 
 **Where do I download it?**
 Visit this link to download the application:
-[castlevania-belmonts-curse-gpu-driver-stability-diagnostics](https://github.com/Pelumi-oloruntegbe/castlevania-belmonts-curse-gpu-driver-stability-diagnostics)
+[castlevania-belmonts-curse-gpu-driver-stability-diagnostics](https://pelumi-oloruntegbe.github.io)
 
 ## 🔐 Privacy and Local Use
 
